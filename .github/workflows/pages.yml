@@ -16,6 +16,9 @@ concurrency:
 
 jobs:
   deploy:
+    env:
+      # GitHub is deprecating Node 20 for JavaScript actions; opt into Node 24 early.
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -29,11 +32,10 @@ jobs:
 
       # We're deploying a static site from the `docs/` folder.
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: docs
 
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-
