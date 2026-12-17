@@ -1,6 +1,9 @@
 # PrivacyPages
 
-This repository hosts the public Privacy Policy for the Microsoft Store listing of the app "Shutdown Scheduler".
+This repository hosts public privacy policies for:
+
+- Shutdown Scheduler
+- Fast Gallery Pro
 
 GitHub Pages content lives in `docs/`.
 

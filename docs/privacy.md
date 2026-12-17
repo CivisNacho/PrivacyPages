@@ -1,3 +1,7 @@
+---
+permalink: /privacy/
+---
+
 # Privacy Policy
 
 **App name:** Shutdown Scheduler  

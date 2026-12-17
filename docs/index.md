@@ -1,4 +1,5 @@
 # Privacy
 
-- [Privacy Policy](./privacy/)
+- [Shutdown Scheduler Privacy Policy](./privacy/)
+- [Fast Gallery Pro Privacy Policy](./fast-gallery-pro/)
 
